@@ -8,6 +8,20 @@ ordinary PC code. That is what makes the picture and input lag below possible.
 
 **No game code or data is included.** You build it from your own disc (see *Building*).
 
+<p align="center"><img src="images/sfa3u_title.png" alt="Street Fighter Alpha 3 Upper title screen" width="80%"></p>
+
+<table><tr>
+<td width="50%"><img src="images/sfa3u_fight.png" alt="Guile vs Rose"></td>
+<td width="50%"><img src="images/sfa3u_select.png" alt="Player select"></td>
+</tr></table>
+
+<sub>Screenshots: the default 4:3 picture with integer scaling, using ReShade with the Guest Advanced CRT shader.</sub>
+
+## The game
+
+- **All the modes:** Arcade, Versus, Training, Dramatic Battle and Survival.
+- **The full roster:** Upper adds **Guile, Dee Jay, T. Hawk, Fei Long and Evil Ryu** to the Alpha 3 roster.
+
 ## Highlights
 
 ### Correct pixel aspect ratio
@@ -26,7 +40,9 @@ ordinary PC code. That is what makes the picture and input lag below possible.
 - Changes show in a small message outside the game picture, so ReShade shaders don't garble the text.
 
 ### Picture
-- **Direct3D 11, so ReShade works** (CRT shaders and the like).
+- **Direct3D 11, so ReShade works.**
+- **Recommended: the Guest Advanced CRT shader for ReShade** (not included; get it separately). Paired with the
+  correct 4:3 aspect and integer scaling, it gives a very convincing arcade-monitor look, as in the screenshots above.
 
 ### Sound
 - **Arcade sound, restored.** The PS2 version plays its fight sounds from PS2 samples, but the disc also holds Upper's arcade-style sound program and samples. Here that program runs on an emulated Z80 and plays through an emulation of the arcade Q-Sound chip, with its 3D filter and echo.
@@ -105,7 +121,7 @@ In this folder:
 4. Copy **`dl-1425.bin`** next to `sfa3u.exe`.
 5. Run `sfa3u.exe`. The first time, it asks for your ISO and remembers it.
 
-`README.txt` has more detail on volume, settings files and ReShade. `NOTES.md` holds the research notes.
+`README.txt` has more detail on volume, settings files and ReShade (in its installer, pick the exe and *Microsoft DirectX 10/11/12*). `NOTES.md` holds the research notes.
 
 ## Volume
 
