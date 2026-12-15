@@ -10,7 +10,7 @@ sfa3u.log   - log of the last run (there is no console window).
 Starts fullscreen, 4:3, integer scaling and V-sync on. Command-line options (in a shortcut or run.bat):
   --windowed, --no-vsync, --renderer=...
 Keys: P pause (simple freeze), R soft reset, F1 aspect (4:3 / square pixels), F2 integer scaling, F3 V-sync on/off (saved),
-  F4 arcade / PS2 sound, F5 / F6 frame delay, F7 refresh wait (lowest lag), F9 test tone, F11 fullscreen, Esc quit.
+  F5 / F6 frame delay, F7 refresh wait (lowest lag), F9 test tone, F11 fullscreen, Esc quit.
 Player 1 keyboard: arrows move, A/S/D = Square/Triangle/R1, Z/X/C = Cross/Circle/R2, Q/W = L1/L2, Enter = Start, 5 = coin.
 Controllers (first = P1, second = P2), PlayStation layout:
   Square/X, Triangle/Y, Cross/A, Circle/B, L1/LB, R1/RB, L2/LT, R2/RT = the PS2 buttons;
@@ -32,14 +32,14 @@ after the ISO path in run.bat, and pick the matching API in ReShade.
 
 VOLUME
   volume.txt (next to sfa3u.exe): music, announcer, arcade (Q-Sound effects/voices), effects (PS2 samples, menus) as
-  percent of the default balance, and arcade_sound=1/0. Edit and restart the game.
+  percent of the default balance. Edit and restart the game.
 
 ARCADE SOUND
   The PS2 Upper plays its effects and voices from PS2 samples, but the disc also has Upper's arcade-style
-  sound set (a Z80 sound program and 8 MB of Q-Sound samples). By default this build runs that program on
-  an emulated Z80 and plays it through the arcade Q-Sound chip (with dl-1425.bin next to the exe: the
-  chip's 3D filter and echo too). The arranged soundtrack is kept. F4 switches to the PS2 samples.
-  The super-finish sound comes from the PS2 samples either way, like the menu sounds: the arcade sound
+  sound set (a Z80 sound program and 8 MB of Q-Sound samples). This build runs that program on an emulated Z80
+  and plays it through the arcade Q-Sound chip with its 3D filter and echo. That needs dl-1425.bin, the
+  chip's program from your own MAME qsound.zip, next to sfa3u.exe; the game won't start without it.
+  The arranged soundtrack is kept. The super-finish sound comes from the PS2 samples, like the menu sounds: the arcade sound
   program has no matching sound for it.
   sound_log=1 in volume.txt writes sound_log.txt (every sound the game asks for and where it went).
 
