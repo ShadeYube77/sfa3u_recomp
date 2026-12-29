@@ -1,0 +1,9 @@
+# Volume levels, in percent of the built-in balance (100 = default, 0-400). Read at startup.
+# music        = soundtrack
+# announcer    = the announcer ("Round 1... Fight!", character names)
+# arcade       = fight voices and effects (Q-Sound)
+# effects      = the menu sounds and the super-finish sound
+music=100
+announcer=100
+arcade=100
+effects=100
