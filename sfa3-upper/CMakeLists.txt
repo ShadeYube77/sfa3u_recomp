@@ -17,7 +17,7 @@ set(SFA3U_RES "")
 if(WIN32 AND EXISTS ${CMAKE_SOURCE_DIR}/src/sfa3u.ico)   # optional: put your own icon at src/sfa3u.ico
   set(SFA3U_RES src/sfa3u.rc)
 endif()
-add_executable(sfa3u WIN32 ${SFA3U_RES} src/main.c src/osdwin.c src/game.c src/kernel.c src/hle.c src/video.c src/qsound.c src/disc.c src/adx.c src/audio.c src/overlay.c src/spu.c src/z80.c src/sndcpu.c ${GEN_SOURCES})
+add_executable(sfa3u WIN32 ${SFA3U_RES} src/main.c src/osdwin.c src/game.c src/boot_state.c src/kernel.c src/hle.c src/video.c src/qsound.c src/disc.c src/adx.c src/audio.c src/overlay.c src/spu.c src/z80.c src/sndcpu.c ${GEN_SOURCES})
 target_include_directories(sfa3u PRIVATE src gen)
 target_link_libraries(sfa3u PRIVATE SDL3::SDL3-static)
 if(WIN32)

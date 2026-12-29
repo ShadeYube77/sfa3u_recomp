@@ -13,7 +13,7 @@ void slog(const char *fmt, ...){ if(!g_soundlog) return; va_list a; va_start(a,f
    Q-Sound voices/effects ~1000, ADX music ~3050, PS2 voice/menu bank ~4150 at unity. Tuned by ear
    against the PS2 version: arcade voices/effects lifted most, music a little under them, the PS2-side
    bank (spu_gain, spu.c) level with the arcade voices, everything ~30% louder than the first balance. */
-float audio_music_gain=0.95f, audio_sfx_gain=2.1f, audio_announcer_gain=0.37f;   /* announcer (ADX clips): measured against the arcade Q-Sound announcer, ~8 dB under the old level */    /* arcade Q-Sound level (as tuned for Gold) */
+float audio_music_gain=0.665f, audio_sfx_gain=2.52f, audio_announcer_gain=0.444f;   /* 2026-12-18: rebalanced by ear (music x0.7, arcade x1.2, announcer x1.2) */   /* announcer (ADX clips): measured against the arcade Q-Sound announcer, ~8 dB under the old level */    /* arcade Q-Sound level (as tuned for Gold) */
 /* SFA3 Upper: 1 = fight effects and voices from the arcade sound chip (Q-Sound), 0 = from the PS2 sound banks.
    Menu sounds (port 1) and music are the same either way. */
 int audio_arcade=1;
